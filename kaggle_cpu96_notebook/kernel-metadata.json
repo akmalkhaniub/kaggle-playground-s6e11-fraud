@@ -1,0 +1,19 @@
+{
+  "id": "akmalshahbaz/s6e11-cpu-113-key-pair-glm-boost-specialist",
+  "title": "S6E11 CPU 113-Key Pair GLM-Boost Specialist",
+  "code_file": "s6e11_cpu_96k_pair_glm_boost.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "uditjain13/credit-card-fraud-detection-2026"
+  ],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "akmalshahbaz/s6e11-gpu-digit-character-cnn-deepsets",
+  "title": "S6E11 GPU Digit-Character CNN DeepSets",
+  "code_file": "s6e11_gpu_digit_cnn_deepsets.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

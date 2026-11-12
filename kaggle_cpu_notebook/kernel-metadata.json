@@ -1,0 +1,18 @@
+{
+  "id": "akmalshahbaz/s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble",
+  "title": "S6E11 CPU Joint GLM + Shallow GBDT Fast Ensemble",
+  "code_file": "s6e11_cpu_glm_lgb_fast.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "uditjain13/credit-card-fraud-detection-2026"
+  ],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "kernel_sources": []
+}

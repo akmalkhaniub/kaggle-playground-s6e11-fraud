@@ -1,14 +1,16 @@
 {
   "id": "akmalshahbaz/s6e11-credit-card-fraud-stacking-ensemble",
-  "title": "[S6E11] Credit Card Fraud: Multi-Model Grandmaster Stacking (XGB + Cat + LGB)",
+  "title": "S6E11 Credit Card Fraud Stacking Ensemble",
   "code_file": "s6e11_credit_card_fraud_ensemble.ipynb",
   "language": "python",
   "kernel_type": "notebook",
   "is_private": false,
   "enable_gpu": true,
   "enable_tpu": false,
-  "enable_internet": true,
-  "dataset_sources": [],
+  "enable_internet": false,
+  "dataset_sources": [
+    "uditjain13/credit-card-fraud-detection-2026"
+  ],
   "competition_sources": [
     "playground-series-s6e11"
   ],
