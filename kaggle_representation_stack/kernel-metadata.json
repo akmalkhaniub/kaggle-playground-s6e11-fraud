@@ -1,0 +1,22 @@
+{
+  "id": "akmalshahbaz/s6e11-controlled-probability-stack",
+  "title": "S6E11 Controlled Probability Stack",
+  "code_file": "experiment.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "kernel_sources": [
+    "akmalshahbaz/s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble",
+    "akmalshahbaz/s6e11-credit-card-fraud-stacking-ensemble",
+    "akmalshahbaz/s6e11-cpu-113-key-pair-glm-boost-specialist",
+    "akmalshahbaz/s6e11-gpu-digit-character-cnn-deepsets",
+    "akmalshahbaz/s6e11-gpu-fixed-epoch-realmlp-and-tabm-ensemble"
+  ]
+}

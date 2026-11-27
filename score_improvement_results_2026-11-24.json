@@ -1,0 +1,16 @@
+[
+  {
+    "experiment": "kaggle_representation_stack",
+    "baseline_confirmation_mean": 0.9510937955249537,
+    "candidate": "rank_plus_native",
+    "candidate_confirmation_mean": 0.9510624883469099,
+    "eligible": false
+  },
+  {
+    "experiment": "kaggle_interaction_stack",
+    "baseline_confirmation_mean": 0.9510937955249537,
+    "candidate": "linear_nonlinear_blend",
+    "candidate_confirmation_mean": 0.9510827674581437,
+    "eligible": false
+  }
+]

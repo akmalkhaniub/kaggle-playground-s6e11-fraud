@@ -1,0 +1,84 @@
+{
+  "selection_seed": 17,
+  "confirmation_seeds": [
+    19,
+    23
+  ],
+  "fixed_c": 0.2,
+  "selection_auc": {
+    "baseline_rank": 0.9510987837789934,
+    "native_score": 0.9508306479868011,
+    "rank_plus_native": 0.9510709976446763
+  },
+  "confirmation_auc": {
+    "baseline_rank": [
+      0.9510962671230114,
+      0.951091323926896
+    ],
+    "rank_plus_native": [
+      0.9510539171488778,
+      0.9510710595449421
+    ]
+  },
+  "gains": [
+    -4.234997413365971e-05,
+    -2.026438195390501e-05
+  ],
+  "eligible_for_submission": false,
+  "candidate": "rank_plus_native",
+  "winner": "baseline_rank",
+  "names": [
+    "s6e11-credit-card-fraud-stacking-ensemble:m5_lgb_l3_p5_3s",
+    "s6e11-credit-card-fraud-stacking-ensemble:m4_xgb_d2_p3_5s",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m2_lgb_l3_glm_boost_2s",
+    "s6e11-credit-card-fraud-stacking-ensemble:m3_lgb_l3_glm_boost_3s",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m3_lgb_l3_p5_2s",
+    "s6e11-credit-card-fraud-stacking-ensemble:m2_xgb_d2_glm_boost_3s",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m6_xgb_d2_p3_cpu",
+    "s6e11-gpu-fixed-epoch-realmlp-and-tabm-ensemble:g2_realmlp_fixed2e",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m5_lgb_l2_additive",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m7_sklearn_hgb_l4",
+    "s6e11-credit-card-fraud-stacking-ensemble:m7_xgb_d1_p3_3s",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m1_joint_glm",
+    "s6e11-credit-card-fraud-stacking-ensemble:m1_joint_glm",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_lgb_l4_glm_boost_113k",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_hgb_l6_113k",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_lgb_l5_s60_orig_pair",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_glm_113k_c02",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m4_lgb_l4_s100_orig",
+    "s6e11-credit-card-fraud-stacking-ensemble:m8_cat_d3_p3",
+    "s6e11-credit-card-fraud-stacking-ensemble:m6_lgb_l4_s100_orig",
+    "s6e11-credit-card-fraud-stacking-ensemble:m9_cat_d4_p3_orig",
+    "s6e11-gpu-digit-character-cnn-deepsets:g_cnn_deepsets"
+  ],
+  "input_prediction_hashes": {
+    "s6e11-credit-card-fraud-stacking-ensemble:m5_lgb_l3_p5_3s": "a2efb02b575acd8bf517912f4be7f0237ca07ee4196dbac178bdfc8e7e6775e1",
+    "s6e11-credit-card-fraud-stacking-ensemble:m4_xgb_d2_p3_5s": "a03ef391ca98e78abf1b77cc88fde8c00cce6e47fdaf1539e8f657bfca8bfffa",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m2_lgb_l3_glm_boost_2s": "a9e9dd5646bde5b98f714e10a4a5c793ea690bc355db161737f61f97a606dfd2",
+    "s6e11-credit-card-fraud-stacking-ensemble:m3_lgb_l3_glm_boost_3s": "14953598639128c9c59481d905e7d51ae8bcfb1ec353297c28097d527a0b2921",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m3_lgb_l3_p5_2s": "1401ea2be10605b31fe0cbdc35858996f7486a850f8abec213cad7d2665f0291",
+    "s6e11-credit-card-fraud-stacking-ensemble:m2_xgb_d2_glm_boost_3s": "e64a36fc6802d3c18c63a15c43caef2f4b4500f21f40aa8ddac8ae1394261b2d",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m6_xgb_d2_p3_cpu": "ed01450705960eafce7a38365019d216998a3d5c7035d32a1c2280fa2b73a3d0",
+    "s6e11-gpu-fixed-epoch-realmlp-and-tabm-ensemble:g2_realmlp_fixed2e": "a2d7abc20fb03ba7022339c1cbb9deb1aaca26ea262e6a752b40fb5e63c717b7",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m5_lgb_l2_additive": "3fed6f455f997c372781fea4b20a1345628ffbec2cc253ff635e12914e0d4b78",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m7_sklearn_hgb_l4": "217bef6a6d76bb65d861f42de92e2fff98f7ad2d0cb079348b0b78e1b52c3f74",
+    "s6e11-credit-card-fraud-stacking-ensemble:m7_xgb_d1_p3_3s": "4b8aba658f90a39aa32a755b1ae81e4d4a0e6b4519e1dcd4870d8552e20341bd",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m1_joint_glm": "9925a4e7064f0e20e86219c0c69c0b7c9d4ed47f6ed753c11ab7c369bf5b63ef",
+    "s6e11-credit-card-fraud-stacking-ensemble:m1_joint_glm": "f60894242a837db2a33c0815109ef29f9e8d6a2ecb696d3b48e57104003dcb77",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_lgb_l4_glm_boost_113k": "43c94c87ddad42ec4ff632b70e017066691462fda15bdcc62678ad4ce423e2af",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_hgb_l6_113k": "2b662e8b56444cd469c26f775ccf614efb26e70b5aa545f80c5bc81e2d538039",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_lgb_l5_s60_orig_pair": "79fefcef2c569cd03ab95d2e6b413bb95db3f26ddf745f3fd90aa4cd895fb568",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_glm_113k_c02": "2da1afbd47c8b3d2ab3a1879bfaf76d5acf9148ae9fbeeecf6a4aafcb2720e2e",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m4_lgb_l4_s100_orig": "24a602e585ec9a4d24be107256a0a5a3ad846b97e9ae7e8f9ba9b32899056de6",
+    "s6e11-credit-card-fraud-stacking-ensemble:m8_cat_d3_p3": "afc154df628abe2a8cf8c3b0e6fbaf681e13416a3418235a5e04437e9e84691c",
+    "s6e11-credit-card-fraud-stacking-ensemble:m6_lgb_l4_s100_orig": "cb32f0bf43c505355888b18e47400bda00668f958717ed52485b06909f8e6b98",
+    "s6e11-credit-card-fraud-stacking-ensemble:m9_cat_d4_p3_orig": "614506e443a9ba4c5e304ab49fb4d8a51c9964d1236821580e0ea57f67768fb5",
+    "s6e11-gpu-digit-character-cnn-deepsets:g_cnn_deepsets": "a64a56466d3a04ab9b15fe84b01a8fe1540bfcd802f060743712890e01a3359a"
+  },
+  "limitations": [
+    "Existing OOF base predictions; not fully nested base retraining",
+    "Repeated split seeds reuse observations, not independent datasets",
+    "Historical model selection used these labels",
+    "Leaderboard performance is unknown until scored"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "names": [
+    "s6e11-credit-card-fraud-stacking-ensemble:m5_lgb_l3_p5_3s",
+    "s6e11-credit-card-fraud-stacking-ensemble:m4_xgb_d2_p3_5s",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m2_lgb_l3_glm_boost_2s",
+    "s6e11-credit-card-fraud-stacking-ensemble:m3_lgb_l3_glm_boost_3s",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m3_lgb_l3_p5_2s",
+    "s6e11-credit-card-fraud-stacking-ensemble:m2_xgb_d2_glm_boost_3s",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m6_xgb_d2_p3_cpu",
+    "s6e11-gpu-fixed-epoch-realmlp-and-tabm-ensemble:g2_realmlp_fixed2e",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m5_lgb_l2_additive",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m7_sklearn_hgb_l4",
+    "s6e11-credit-card-fraud-stacking-ensemble:m7_xgb_d1_p3_3s",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m1_joint_glm",
+    "s6e11-credit-card-fraud-stacking-ensemble:m1_joint_glm",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_lgb_l4_glm_boost_113k",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_hgb_l6_113k",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_lgb_l5_s60_orig_pair",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_glm_113k_c02",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m4_lgb_l4_s100_orig",
+    "s6e11-credit-card-fraud-stacking-ensemble:m8_cat_d3_p3",
+    "s6e11-credit-card-fraud-stacking-ensemble:m6_lgb_l4_s100_orig",
+    "s6e11-credit-card-fraud-stacking-ensemble:m9_cat_d4_p3_orig",
+    "s6e11-gpu-digit-character-cnn-deepsets:g_cnn_deepsets"
+  ],
+  "picked_names": [
+    "s6e11-credit-card-fraud-stacking-ensemble:m5_lgb_l3_p5_3s",
+    "s6e11-gpu-fixed-epoch-realmlp-and-tabm-ensemble:g2_realmlp_fixed2e",
+    "s6e11-cpu-joint-glm-shallow-gbdt-fast-ensemble:m2_lgb_l3_glm_boost_2s",
+    "s6e11-cpu-113-key-pair-glm-boost-specialist:c2_lgb_l5_s60_orig_pair"
+  ],
+  "baseline_c": 0.2,
+  "subset_c": 0.05,
+  "full_holdout": [
+    0.9511166427514266,
+    0.9510784470557654
+  ],
+  "subset_holdout": [
+    0.9509869209251882,
+    0.9509541310617649
+  ],
+  "full_holdout_mean": 0.951097544903596,
+  "subset_holdout_mean": 0.9509705259934765,
+  "used": "full"
+}

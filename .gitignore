@@ -9,3 +9,6 @@ __pycache__/
 data/
 working/
 submission.csv
+
+*.log
+kaggle_*/output*/**/*.csv
